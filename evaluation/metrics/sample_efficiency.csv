@@ -1,0 +1,3 @@
+method,target_return,first_observed_steps,best_mean_return,best_checkpoint_steps,total_training_steps
+standard_hybrid,200,16000,235.66666666666666,16000,20000
+value_aware_hybrid,200,6000,324.3,6000,20000
